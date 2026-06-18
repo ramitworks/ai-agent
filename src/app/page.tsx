@@ -380,9 +380,6 @@ function Composer({
           </button>
         )}
       </div>
-      <p className="mt-2 text-center text-[0.7rem] text-muted/60">
-        Real tools · Wikipedia, Open-Meteo, calculator · Powered by Gemini + Vercel AI SDK
-      </p>
     </div>
   );
 }
